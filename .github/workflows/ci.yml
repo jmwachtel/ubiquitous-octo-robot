@@ -76,3 +76,5 @@ jobs:
         run: echo "step 29"
       - name: Smoke test step 30
         run: echo "step 30"
+      - name: Test
+        run: echo "Test"
