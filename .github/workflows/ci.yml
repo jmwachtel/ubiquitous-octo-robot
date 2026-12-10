@@ -10,6 +10,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Check README is present
         run: test -s README.md
+      - name: Start smoke test
+        run: echo "Starting smoke test"
       - name: add new file
         run: echo "new file" > newfile.txt
       - name: Wait 30 seconds
