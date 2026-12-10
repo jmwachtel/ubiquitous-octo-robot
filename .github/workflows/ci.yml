@@ -14,3 +14,63 @@ jobs:
         run: echo "new file" > newfile.txt
       - name: Wait 30 seconds
         run: sleep 30
+      - name: Smoke test step 01
+        run: echo "step 01"
+      - name: Smoke test step 02
+        run: echo "step 02"
+      - name: Smoke test step 03
+        run: echo "step 03"
+      - name: Smoke test step 04
+        run: echo "step 04"
+      - name: Smoke test step 05
+        run: echo "step 05"
+      - name: Smoke test step 06
+        run: echo "step 06"
+      - name: Smoke test step 07
+        run: echo "step 07"
+      - name: Smoke test step 08
+        run: echo "step 08"
+      - name: Smoke test step 09
+        run: echo "step 09"
+      - name: Smoke test step 10
+        run: echo "step 10"
+      - name: Smoke test step 11
+        run: echo "step 11"
+      - name: Smoke test step 12
+        run: echo "step 12"
+      - name: Smoke test step 13
+        run: echo "step 13"
+      - name: Smoke test step 14
+        run: echo "step 14"
+      - name: Smoke test step 15
+        run: echo "step 15"
+      - name: Smoke test step 16
+        run: echo "step 16"
+      - name: Smoke test step 17
+        run: echo "step 17"
+      - name: Smoke test step 18
+        run: echo "step 18"
+      - name: Smoke test step 19
+        run: echo "step 19"
+      - name: Smoke test step 20
+        run: echo "step 20"
+      - name: Smoke test step 21
+        run: echo "step 21"
+      - name: Smoke test step 22
+        run: echo "step 22"
+      - name: Smoke test step 23
+        run: echo "step 23"
+      - name: Smoke test step 24
+        run: echo "step 24"
+      - name: Smoke test step 25
+        run: echo "step 25"
+      - name: Smoke test step 26
+        run: echo "step 26"
+      - name: Smoke test step 27
+        run: echo "step 27"
+      - name: Smoke test step 28
+        run: echo "step 28"
+      - name: Smoke test step 29
+        run: echo "step 29"
+      - name: Smoke test step 30
+        run: echo "step 30"
