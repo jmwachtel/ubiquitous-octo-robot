@@ -1,0 +1,16 @@
+name: CI
+
+on:
+  pull_request:
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check README is present
+        run: test -s README.md
+      - name: add new file
+        run: echo "new file" > newfile.txt
+      - name: Wait 45 seconds
+        run: sleep 45
