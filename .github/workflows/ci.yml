@@ -12,5 +12,5 @@ jobs:
         run: test -s README.md
       - name: add new file
         run: echo "new file" > newfile.txt
-      - name: Wait 40 seconds
-        run: sleep 40
+      - name: Wait 45 seconds
+        run: sleep 45
